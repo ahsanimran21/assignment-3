@@ -2,6 +2,8 @@
 
 A responsive contacts dashboard built with React, HTML, CSS and JavaScript, with Supabase as the database option.
 
+**Live website:** https://ahsanimran21.github.io/assignment-3/
+
 ## Features
 - Sidebar menu, top bar and a grid of contact cards
 - Search contacts by name, location or phone
